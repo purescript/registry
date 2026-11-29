@@ -178,6 +178,15 @@
       "hash": "sha256-imv/A4giZXBeqh/T7EEW7PGTH3qmRaYr46Ech8Yai1o=",
       "publishedTime": "2026-11-23T22:21:26.647Z",
       "ref": ""
+    },
+    "0.4.0": {
+      "bytes": 73188,
+      "compilers": [
+        "0.15.17"
+      ],
+      "hash": "sha256-V5chVsCSVCijlpo/UrH28H2BaqXDJOsgQ2hCWwBl1IM=",
+      "publishedTime": "2026-11-29T22:15:06.363Z",
+      "ref": ""
     }
   },
   "unpublished": {}
