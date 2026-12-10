@@ -110,6 +110,15 @@
       "hash": "sha256-bzaFEhI0AcVpKgc7qkDewbeqhhP0kdf4wuCRkhbzv/M=",
       "publishedTime": "2026-08-06T20:03:16.488Z",
       "ref": ""
+    },
+    "0.6.0": {
+      "bytes": 47018,
+      "compilers": [
+        "0.15.17"
+      ],
+      "hash": "sha256-wLIc5OXKO1kYzMhIzkC3JJtKFwquqlLLalTNoPpk2pE=",
+      "publishedTime": "2026-12-10T18:26:11.311Z",
+      "ref": ""
     }
   },
   "unpublished": {}
