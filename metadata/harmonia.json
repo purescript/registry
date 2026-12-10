@@ -78,6 +78,15 @@
       "hash": "sha256-25mnON4NIYuoNDtcCb/9DO1joR7fazKxnECW2iOxITc=",
       "publishedTime": "2026-07-06T08:07:03.010Z",
       "ref": ""
+    },
+    "0.3.0": {
+      "bytes": 70299,
+      "compilers": [
+        "0.15.17"
+      ],
+      "hash": "sha256-750qXCO9iE4jcvgQfQyvMTR/RmW00KYqgO0170mi5kY=",
+      "publishedTime": "2026-12-10T16:20:22.896Z",
+      "ref": ""
     }
   },
   "unpublished": {}
