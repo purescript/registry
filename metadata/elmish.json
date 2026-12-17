@@ -827,6 +827,7 @@
     "0.16.1": {
       "bytes": 22214,
       "compilers": [
+        "0.15.13",
         "0.15.17"
       ],
       "hash": "sha256-h91k6tixoltmGM2PlPTIxZmy0zEGgTPtesMDJbCJYOI=",
