@@ -819,6 +819,15 @@
       "hash": "sha256-XN6M36Ok/Ud6DQikid+zsZMccFRORf5lKx2us4T4FB4=",
       "publishedTime": "2026-09-09T04:19:50.213Z",
       "ref": ""
+    },
+    "0.16.1": {
+      "bytes": 22214,
+      "compilers": [
+        "0.15.17"
+      ],
+      "hash": "sha256-h91k6tixoltmGM2PlPTIxZmy0zEGgTPtesMDJbCJYOI=",
+      "publishedTime": "2026-12-17T14:48:14.633Z",
+      "ref": ""
     }
   },
   "unpublished": {}
