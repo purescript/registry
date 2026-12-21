@@ -53,6 +53,15 @@
       "hash": "sha256-pUvP8KPifE3dLMVXVWXxsTEHN+/ZpFFKf14QqRDwOxU=",
       "publishedTime": "2026-12-10T18:03:28.960Z",
       "ref": ""
+    },
+    "0.2.1": {
+      "bytes": 13806,
+      "compilers": [
+        "0.15.17"
+      ],
+      "hash": "sha256-lR2Y6RcPwcWNkLk1+TeabkXbtyBGAMff3LFZQwhAveo=",
+      "publishedTime": "2026-12-21T18:04:53.603Z",
+      "ref": ""
     }
   },
   "unpublished": {}
