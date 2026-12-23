@@ -227,6 +227,15 @@
       "hash": "sha256-Gqnwdr+DyQqmoGtql9ixEesrVJihWO7l+acBTAnfpMI=",
       "publishedTime": "2026-12-01T17:13:04.789Z",
       "ref": ""
+    },
+    "2.0.0": {
+      "bytes": 201572,
+      "compilers": [
+        "0.15.17"
+      ],
+      "hash": "sha256-9BLNoHM3oxeDVODBZO/6mvmYqwkNaoCSYh+I0ZvPOY4=",
+      "publishedTime": "2026-12-23T17:32:26.837Z",
+      "ref": ""
     }
   },
   "unpublished": {}
