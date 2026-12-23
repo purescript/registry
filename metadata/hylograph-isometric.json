@@ -35,6 +35,15 @@
       "hash": "sha256-BJImQl+vc0NlmeDyVXyKBrdDSfzXVvYrCwEcOjmhD/8=",
       "publishedTime": "2026-12-15T13:04:02.103Z",
       "ref": ""
+    },
+    "0.2.0": {
+      "bytes": 12882,
+      "compilers": [
+        "0.15.17"
+      ],
+      "hash": "sha256-v/ZCfanrsU0Ma+9+rj5TbvBFk+AXIt6Vc80Hu4UlIaY=",
+      "publishedTime": "2026-12-23T18:49:16.675Z",
+      "ref": ""
     }
   },
   "unpublished": {}
