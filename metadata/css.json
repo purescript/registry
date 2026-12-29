@@ -129,6 +129,15 @@
       "hash": "sha256-PlrDc8jNXAaASILmH+YXr92WIdKqZpVIcE+yADq/ork=",
       "publishedTime": "2026-11-10T21:01:28.581Z",
       "ref": ""
+    },
+    "6.1.2": {
+      "bytes": 31211,
+      "compilers": [
+        "0.15.16"
+      ],
+      "hash": "sha256-5Cu7MGfhCrYfmGkz+5IrZtWXHqzatua3MUu7KcG7E8M=",
+      "publishedTime": "2026-12-29T00:21:56.090Z",
+      "ref": ""
     }
   },
   "unpublished": {}
